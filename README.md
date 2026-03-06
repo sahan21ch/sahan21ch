@@ -1,16 +1,13 @@
-## Hi there 👋
+# README
 
-<!--
-**sahan21ch/sahan21ch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+Hello! My name is **Sahan Chamoditha**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Age:** 23  
+- **Major:** Software Engineering  
+
+I am passionate about technology and software development. This repository contains my projects, experiments, and learning journey in the field of software engineering.
+
+## Contact
+Feel free to connect or collaborate on projects!
